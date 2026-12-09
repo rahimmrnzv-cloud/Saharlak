@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сахар и Лак — студия эпиляции и красоты в Алматы</title>
+<meta name="claude:search" content="Одностраничный лендинг студии красоты «Сахар и Лак» в Алматы: интерактивный прайс-лист на лазерную эпиляцию, шугаринг, ламинирование ресниц и бровей, калькулятор визита и запись в WhatsApp. Нежный кремово-розовый минимализм.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{--bg:#FAF7F5;--card:#F2EAE4;--pink:#E8C5C8;--text:#2C2523;--gold:#B8936C;--muted:#6f6360;--on-gold:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f1a19;--card:#2b2423;--pink:#5a3d41;--text:#f3ebe6;--gold:#d2ae86;--muted:#b8aaa5;--on-gold:#2C2523;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1f1a19;--card:#2b2423;--pink:#5a3d41;--text:#f3ebe6;--gold:#d2ae86;--muted:#b8aaa5;--on-gold:#2C2523;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;margin:0}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.card{background:var(--card);border-radius:1.25rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;padding:.8rem 1.4rem;font-weight:600;font-size:.95rem;transition:.25s;cursor:pointer;border:1px solid var(--gold)}
+.btn-gold{background:var(--gold);color:var(--on-gold)}.btn-gold:hover{opacity:.88;transform:translateY(-1px)}
+.btn-out{color:var(--text)}.btn-out:hover{background:var(--pink)}
+.tab{padding:.6rem 1.1rem;border-radius:999px;background:var(--card);font-size:.9rem;font-weight:500;white-space:nowrap;transition:.25s;cursor:pointer}
+.tab.on{background:var(--gold);color:var(--on-gold)}
+.row{display:flex;align-items:center;gap:.75rem;padding:.85rem 0;border-bottom:1px solid color-mix(in srgb,var(--gold) 25%,transparent)}
+.row:last-child{border-bottom:0}
+.add{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--pink);color:var(--text);font-size:1.3rem;line-height:1;cursor:pointer;transition:.2s}
+.add.sel{background:var(--gold);color:var(--on-gold)}
+.fade{animation:f .4s ease}@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+input,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:.8rem;padding:.75rem 1rem;font:inherit}
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
+.wa-fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;width:3.6rem;height:3.6rem;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.nav a{color:var(--muted)}.nav a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <a href="#top" class="leading-tight">
+      <div class="serif text-2xl font-bold">Сахар и Лак</div>
+      <div class="text-[11px] italic" style="color:var(--gold)">Студия эстетики и гладкости</div>
+    </a>
+    <nav class="nav hidden md:flex gap-6 text-sm">
+      <a href="#price">Услуги и цены</a><a href="#why">О процедурах</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+77075363917" class="text-sm font-medium hidden sm:block">+7 707 536 39 17</a>
+      <a href="https://wa.me/77075363917" class="btn btn-gold !py-2 !px-4 text-sm">Записаться<span class="hidden sm:inline">&nbsp;в WhatsApp</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="max-w-6xl mx-auto px-4 pt-10 pb-12 md:pt-20 md:pb-20 grid md:grid-cols-5 gap-8 items-center">
+  <div class="md:col-span-3">
+    <p class="text-sm tracking-widest uppercase mb-4" style="color:var(--gold)">Алматы · Студия красоты</p>
+    <h1 class="serif text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05]">Идеальная гладкость и выразительный взгляд в студии «Сахар и Лак»</h1>
+    <p class="mt-5 text-base md:text-lg max-w-xl" style="color:var(--muted)">Лазерная эпиляция для женщин и мужчин, деликатный шугаринг, ламинирование ресниц и бровей, карбоновый пилинг — в самом центре города.</p>
+    <div class="mt-7 flex flex-col sm:flex-row gap-3">
+      <a href="#price" class="btn btn-out">Смотреть прайс</a>
+      <a href="https://wa.me/77075363917?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F" class="btn btn-gold">Записаться</a>
+    </div>
+  </div>
+  <div class="md:col-span-2">
+    <div class="card p-7 text-center" style="background:linear-gradient(160deg,var(--pink),var(--card))">
+      <div class="serif text-6xl" style="color:var(--gold)">✦</div>
+      <p class="serif text-2xl mt-3">Мягкий люкс для вашей кожи</p>
+      <div class="mt-5 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm" style="background:var(--bg)">📍 г. Алматы, ул. Герцена, 117 / ул. Руставели, 27, 2 этаж</div>
+    </div>
+  </div>
+</section>
+
+<section id="price" class="max-w-6xl mx-auto px-4 pt-16">
+  <h2 class="serif text-3xl md:text-5xl font-semibold text-center">Услуги и цены</h2>
+  <p class="text-center mt-2" style="color:var(--muted)">Нажимайте «+», чтобы собрать свой комплекс и увидеть итог визита</p>
+  <div id="tabs" class="mt-7 flex gap-2 overflow-x-auto pb-2 md:justify-center"></div>
+  <div class="mt-5 grid lg:grid-cols-3 gap-5 items-start">
+    <div id="list" class="card p-5 md:p-7 lg:col-span-2"></div>
+    <aside class="card p-5 md:p-6 lg:sticky lg:top-24" style="border:1px solid var(--gold)">
+      <h3 class="serif text-2xl font-semibold">Ваш визит</h3>
+      <ul id="cart" class="mt-3 text-sm space-y-2"></ul>
+      <div class="mt-4 pt-4 flex justify-between items-baseline" style="border-top:1px solid var(--gold)">
+        <span>Итого</span><span id="total" class="serif text-3xl font-bold" style="color:var(--gold)">0 ₸</span>
+      </div>
+      <div class="mt-4 grid gap-2">
+        <a id="sendCart" class="btn btn-gold w-full" target="_blank" rel="noopener" href="https://wa.me/77075363917">Отправить в WhatsApp</a>
+        <a href="#book" class="btn btn-out w-full">Перейти к записи</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="why" class="max-w-6xl mx-auto px-4 pt-16">
+  <h2 class="serif text-3xl md:text-5xl font-semibold text-center">Почему выбирают «Сахар и Лак»</h2>
+  <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    <div class="card p-6"><div class="text-3xl">🧼</div><h3 class="serif text-xl font-semibold mt-3">Стерильность</h3><p class="text-sm mt-2" style="color:var(--muted)">Одноразовые расходники и тщательная обработка инструментов для каждой клиентки.</p></div>
+    <div class="card p-6"><div class="text-3xl">🤍</div><h3 class="serif text-xl font-semibold mt-3">Деликатные мастера</h3><p class="text-sm mt-2" style="color:var(--muted)">Опытные специалисты работают бережно и объясняют каждый шаг процедуры.</p></div>
+    <div class="card p-6"><div class="text-3xl">✨</div><h3 class="serif text-xl font-semibold mt-3">Комбо-программы</h3><p class="text-sm mt-2" style="color:var(--muted)">Выгодные наборы зон — вы платите меньше, а результат получаете полный.</p></div>
+    <div class="card p-6"><div class="text-3xl">🏛️</div><h3 class="serif text-xl font-semibold mt-3">Уютная студия в центре</h3><p class="text-sm mt-2" style="color:var(--muted)">Ждём вас на ул. Герцена, 117 / ул. Руставели, 27 (2 этаж) — удобно добираться из любой точки Алматы.</p></div>
+  </div>
+</section>
+
+<section id="book" class="max-w-6xl mx-auto px-4 pt-16 pb-16">
+  <div class="grid md:grid-cols-2 gap-5" id="contacts">
+    <form id="form" class="card p-6 md:p-8 grid gap-3" onsubmit="return false">
+      <h2 class="serif text-3xl font-semibold">Онлайн-запись</h2>
+      <p class="text-sm" style="color:var(--muted)">Мы ответим в WhatsApp и подберём удобное время.</p>
+      <input id="fName" placeholder="Ваше имя" autocomplete="name">
+      <input id="fPhone" type="tel" placeholder="Телефон" autocomplete="tel">
+      <textarea id="fServ" rows="3" placeholder="Услуги (подтянутся из прайса автоматически)"></textarea>
+      <input id="fDate" type="date">
+      <a id="sendForm" class="btn btn-gold" target="_blank" rel="noopener" href="https://wa.me/77075363917">Отправить в WhatsApp</a>
+    </form>
+    <div class="card p-6 md:p-8">
+      <h2 class="serif text-3xl font-semibold">Контакты</h2>
+      <p class="mt-4 text-sm" style="color:var(--muted)">Адрес</p>
+      <p class="font-medium">г. Алматы, ул. Герцена, 117 / ул. Руставели, 27, 2 этаж</p>
+      <a class="btn btn-out mt-3 text-sm" target="_blank" rel="noopener" href="https://2gis.kz/almaty/search/%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%BD%D0%B0%20117">Открыть в 2ГИС</a>
+      <p class="mt-5 text-sm" style="color:var(--muted)">Телефон и WhatsApp</p>
+      <p class="font-medium"><a href="tel:+77075363917">+7 707 536 39 17</a></p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <a class="btn btn-gold text-sm" href="https://wa.me/77075363917">WhatsApp</a>
+        <a class="btn btn-out text-sm" target="_blank" rel="noopener" href="https://www.instagram.com/sahar_lak_laser">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="text-center text-sm pb-10" style="color:var(--muted)">© 2026 Студия красоты «Сахар и Лак»</footer>
+
+<a href="https://wa.me/77075363917" class="wa-fab" aria-label="Написать в WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>
+</a>
+
+<script>
+const D=[
+{n:'Лазер (женский зал)',g:[
+ {t:'Выгодные комбо-наборы',i:[['Подмышки + бикини',3990],['Лицо + подмышки + шея',4990],['Спина + живот + шея + подмышки',7990],['Ноги полностью + руки полностью + ягодицы + бикини',9990],['Тотальное комбо: руки + ноги полностью, глубокое бикини, подмышки, ягодицы, спина, живот',16990]]},
+ {t:'Отдельные зоны',i:[['Усики',1000],['Подмышки',1500],['Ягодицы',1990],['Классическое бикини',2500],['Руки до локтя',2990],['Лицо полностью',2990],['Глубокое бикини',3990],['Руки полностью',3990],['Ноги до колен',3990],['Спина полностью',3990],['Ноги полностью',4990]]}]},
+{n:'Лазер для мужчин',g:[{t:'Laser for Men',i:[['Подмышки + лицо',6000],['Подмышки + бикини',10000],['Подмышки + живот + грудь',12000],['Любые 4–6 зон на выбор',15000]]}]},
+{n:'Шугаринг',g:[
+ {t:'Отдельные зоны',i:[['Подмышки',1000],['Усики',1000],['Руки полностью',3000],['Глубокое бикини',3000],['Ноги полностью',4000]]},
+ {t:'Шугаринг комбо',i:[['Руки полностью + ноги полностью + подмышки + бикини',7990],['Руки + ноги полностью + подмышки + глубокое бикини + линия живота',8990]]}]},
+{n:'Брови, ресницы, уход',g:[{t:'Ресницы и брови',i:[['Ламинирование ресниц',6000],['Ламинирование бровей',6000],['Комплекс: ресницы + брови',11000]]},
+ {t:'Косметология',i:[['Карбоновый пилинг лица',6000]],adv:['Очищает кожу','Уменьшает поры','Омоложение','Убирает пигментацию']}]}
+];
+const fmt=n=>n.toLocaleString('ru-RU').replace(/\u00a0/g,' ')+' ₸';
+const sel=new Map();let cur=0;
+const $=id=>document.getElementById(id);
+function tabs(){$('tabs').innerHTML=D.map((d,k)=>`<button class="tab ${k==cur?'on':''}" data-k="${k}">${d.n}</button>`).join('')}
+function list(){
+ $('list').innerHTML='<div class="fade">'+D[cur].g.map(g=>`<h3 class="serif text-2xl font-semibold mt-2 mb-1" style="color:var(--gold)">${g.t}</h3>`+
+  g.i.map(([n,p])=>{const key=n;return `<div class="row"><div class="flex-1 text-[15px] ${n.startsWith('АКЦИЯ')?'font-semibold':''}">${n}</div><div class="serif text-xl font-bold whitespace-nowrap">${fmt(p)}</div><button class="add ${sel.has(key)?'sel':''}" data-n="${n}" data-p="${p}" aria-label="Добавить">${sel.has(key)?'✓':'+'}</button></div>`}).join('')+
+  (g.adv?`<div class="grid grid-cols-2 gap-2 mt-3 mb-4">${g.adv.map(a=>`<div class="rounded-xl px-3 py-2 text-sm" style="background:var(--bg)">✓ ${a}</div>`).join('')}</div>`:'')).join('')+'</div>';
+}
+function cart(){
+ let t=0;sel.forEach(p=>t+=p);
+ $('cart').innerHTML=sel.size?[...sel].map(([n,p])=>`<li class="flex justify-between gap-3"><span>${n}</span><b class="whitespace-nowrap">${fmt(p)}</b></li>`).join(''):'<li style="color:var(--muted)">Пока ничего не выбрано</li>';
+ $('total').textContent=fmt(t);
+ $('fServ').value=sel.size?[...sel].map(([n,p])=>`• ${n} — ${fmt(p)}`).join('\n')+`\nИтого: ${fmt(t)}`:$('fServ').value.startsWith('•')?'':$('fServ').value;
+}
+document.addEventListener('click',e=>{
+ const tb=e.target.closest('.tab');if(tb){cur=+tb.dataset.k;tabs();list();return}
+ const b=e.target.closest('.add');if(b){const n=b.dataset.n;sel.has(n)?sel.delete(n):sel.set(n,+b.dataset.p);list();cart()}
+});
+const wl=t=>'https://wa.me/77075363917?text='+encodeURIComponent(t);
+function upd(){
+ let t=0;sel.forEach(p=>t+=p);
+ $('sendCart').href=wl(sel.size?'Здравствуйте! Хочу записаться на:\n'+[...sel].map(([n,p])=>`• ${n} — ${fmt(p)}`).join('\n')+`\nИтого: ${fmt(t)}`:'Здравствуйте! Хочу записаться в студию.');
+ const n=$('fName').value.trim(),p=$('fPhone').value.trim(),s=$('fServ').value.trim(),d=$('fDate').value;
+ $('sendForm').href=wl(`Здравствуйте! Меня зовут ${n||'—'}.\nТелефон: ${p||'—'}\nУслуги:\n${s||'нужна консультация'}\nЖелаемая дата: ${d||'уточним'}`);
+}
+document.addEventListener('click',upd);
+['fName','fPhone','fServ','fDate'].forEach(i=>{$(i).addEventListener('input',upd);$(i).addEventListener('change',upd)});
+tabs();list();cart();upd();
+</script>
+</body>
+</html>
